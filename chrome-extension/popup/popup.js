@@ -1,4 +1,4 @@
-const API_BASE = 'http://comforting-blancmange-f522b1.netlify.app/'; // Change to your production URL
+import { API_BASE } from './config.js';
 
 const views = {
   landing: document.getElementById('landing-view'),
