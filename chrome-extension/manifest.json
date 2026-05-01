@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Worth It?",
+  "version": "1.0",
+  "description": "The ultimate verdict on what's actually worth watching.",
+  "action": {
+    "default_popup": "popup/popup.html"
+  },
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost:3000/*",
+    "https://worthwatcher.vercel.app/*"
+  ]
+}

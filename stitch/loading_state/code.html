@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>POPCORN PROPHET - Consulting the Kernels</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#006e16",
+              "on-primary": "#002203",
+              "surface": "#131313",
+              "surface-variant": "#353534",
+              "inverse-on-surface": "#313030",
+              "secondary-fixed": "#ffb4a8",
+              "on-secondary-container": "#ffdad4",
+              "surface-bright": "#3a3939",
+              "surface-container-highest": "#353534",
+              "surface-tint": "#00e639",
+              "on-error": "#690005",
+              "on-secondary-fixed-variant": "#7e0100",
+              "error": "#ffb4ab",
+              "secondary-fixed-dim": "#ff8a78",
+              "secondary": "#ffb4a8",
+              "outline": "#919191",
+              "on-tertiary-fixed": "#ffffff",
+              "on-secondary": "#410000",
+              "surface-dim": "#131313",
+              "primary-fixed-dim": "#00530e",
+              "on-error-container": "#ffdad6",
+              "primary": "#ffffff",
+              "primary-container": "#00f63e",
+              "on-tertiary": "#1a1c1c",
+              "secondary-container": "#930100",
+              "error-container": "#93000a",
+              "on-tertiary-fixed-variant": "#e2e2e2",
+              "primary-fixed": "#006e16",
+              "on-secondary-fixed": "#410000",
+              "tertiary-fixed-dim": "#454747",
+              "on-primary-fixed-variant": "#72ff70",
+              "surface-container-low": "#1c1b1b",
+              "tertiary-container": "#909191",
+              "tertiary-fixed": "#5d5f5f",
+              "on-background": "#e5e2e1",
+              "on-surface-variant": "#c6c6c6",
+              "surface-container-high": "#2a2a2a",
+              "background": "#131313",
+              "on-primary-container": "#000000",
+              "on-primary-fixed": "#ffffff",
+              "outline-variant": "#474747",
+              "tertiary": "#e2e2e2",
+              "on-tertiary-container": "#000000",
+              "surface-container": "#201f1f",
+              "surface-container-lowest": "#0e0e0e",
+              "on-surface": "#e5e2e1",
+              "inverse-surface": "#e5e2e1"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        @keyframes custom-spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .animate-cinematic-spin {
+            animation: custom-spin 2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+        }
+        .loading-text-fade {
+            animation: text-cycle 6s infinite;
+        }
+        @keyframes text-cycle {
+            0%, 20% { opacity: 0; transform: translateY(10px); }
+            25%, 45% { opacity: 1; transform: translateY(0px); }
+            50%, 70% { opacity: 0; transform: translateY(-10px); }
+            100% { opacity: 0; }
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container overflow-hidden">
+<!-- Top Navigation Bar -->
+<nav class="bg-[#050505]/70 backdrop-blur-xl font-['Inter'] tracking-tight text-[#e5e2e1] docked full-width top-0 fixed no-line transition-colors duration-300 bg-[#131313] to-[#1c1b1b] flat no shadows flex justify-between items-center w-full px-8 py-6 z-50">
+<div class="flex items-center gap-12">
+<span class="text-xl font-black tracking-tighter text-[#00f63e] uppercase">POPCORN PROPHET</span>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-[#474747] hover:text-[#e5e2e1] font-['Inter'] font-medium uppercase tracking-[0.05em] text-[12px] transition-all duration-300" href="#">Discover</a>
+<a class="text-[#474747] hover:text-[#e5e2e1] font-['Inter'] font-medium uppercase tracking-[0.05em] text-[12px] transition-all duration-300" href="#">Trending</a>
+<a class="text-[#474747] hover:text-[#e5e2e1] font-['Inter'] font-medium uppercase tracking-[0.05em] text-[12px] transition-all duration-300" href="#">History</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative group">
+<input class="bg-transparent border-b border-outline-variant focus:border-surface-tint focus:ring-0 text-sm py-1 px-2 w-48 transition-all duration-300 outline-none" disabled="" placeholder="Inception (2010)" type="text"/>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-outline-variant text-sm">search</span>
+</div>
+<span class="material-symbols-outlined text-[#e5e2e1] cursor-pointer hover:bg-[#2a2a2a] p-2 rounded-full transition-all duration-300">account_circle</span>
+</div>
+</nav>
+<!-- Main Content Canvas: The Loading State -->
+<main class="min-h-screen w-full flex flex-col items-center justify-center bg-surface-container-lowest relative overflow-hidden">
+<!-- Background Ambient Glow -->
+<div class="absolute inset-0 pointer-events-none overflow-hidden">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary-container/5 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-0 right-0 w-[400px] h-[400px] bg-secondary-container/5 blur-[100px] rounded-full"></div>
+</div>
+<div class="z-10 flex flex-col items-center text-center max-w-2xl px-8">
+<!-- Cinematic Scrubber / Progress Visual -->
+<div class="w-64 h-[2px] bg-surface-container-highest relative overflow-hidden mb-24">
+<div class="absolute inset-0 bg-primary-container shadow-[0_0_15px_rgba(0,246,62,0.6)] w-1/3 animate-[loading-bar_3s_infinite_ease-in-out]"></div>
+</div>
+<style>
+                @keyframes loading-bar {
+                    0% { transform: translateX(-100%); width: 10%; }
+                    50% { width: 40%; }
+                    100% { transform: translateX(300%); width: 10%; }
+                }
+            </style>
+<!-- Focal Point: Spinner -->
+<div class="relative mb-12">
+<div class="w-24 h-24 border-2 border-outline-variant/10 rounded-full flex items-center justify-center">
+<div class="w-20 h-20 border-t-2 border-primary-container rounded-full animate-cinematic-spin shadow-[0_-4px_10px_-2px_rgba(0,246,62,0.2)]"></div>
+</div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container/40 text-3xl font-light">movie_filter</span>
+</div>
+</div>
+<!-- Cycling Text Sequence -->
+<div class="h-12 relative flex items-center justify-center w-full">
+<p class="absolute label-md uppercase tracking-[0.2em] text-outline text-xs loading-text-fade" style="animation-delay: 0s;">Consulting the salt-encrusted scrolls...</p>
+<p class="absolute label-md uppercase tracking-[0.2em] text-outline text-xs loading-text-fade" style="animation-delay: 2s;">Measuring the butter-to-salt ratio...</p>
+<p class="absolute label-md uppercase tracking-[0.2em] text-outline text-xs loading-text-fade" style="animation-delay: 4s;">Unlocking the Ancient Kettle...</p>
+</div>
+<div class="mt-8 space-y-4">
+<h1 class="text-display-md font-headline font-bold tracking-tighter text-on-surface opacity-80">Heating the Kettle</h1>
+<p class="text-body-md text-outline-variant max-w-sm mx-auto">Consulting the unpopped wisdom of the masses to determine your cinematic fate.</p>
+</div>
+</div>
+<!-- Floating Data Points (Visual Flair) -->
+<div class="absolute top-1/4 right-[10%] opacity-20 hidden lg:block">
+<div class="flex flex-col gap-4 text-[10px] font-mono text-primary-container uppercase tracking-widest">
+<span>&gt; fetching_metadata: true</span>
+<span>&gt; node_cluster: active</span>
+<span>&gt; sentiment_bias: filtered</span>
+</div>
+</div>
+<div class="absolute bottom-1/4 left-[10%] opacity-20 hidden lg:block">
+<div class="flex flex-col gap-4 text-[10px] font-mono text-outline uppercase tracking-widest">
+<span>00:14:52:03</span>
+<span>ENC_MODE: POPCORN_v4</span>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#050505] w-full py-12 px-8 mt-auto border-t border-[#474747]/15 flex flex-col md:flex-row justify-between items-center gap-4 z-50">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#474747]">© 2024 POPCORN PROPHET. BUTTERY FORESIGHT.</span>
+</div>
+<div class="flex gap-8">
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#474747] hover:text-[#00f63e] transition-colors" href="#">Privacy</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#474747] hover:text-[#00f63e] transition-colors" href="#">Terms</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#474747] hover:text-[#00f63e] transition-colors" href="#">API</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#474747] hover:text-[#00f63e] transition-colors" href="#">About</a>
+</div>
+</footer>
+</body></html>

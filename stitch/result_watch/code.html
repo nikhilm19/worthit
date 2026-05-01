@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#006e16",
+              "on-primary": "#002203",
+              "surface": "#131313",
+              "surface-variant": "#353534",
+              "inverse-on-surface": "#313030",
+              "secondary-fixed": "#ffb4a8",
+              "on-secondary-container": "#ffdad4",
+              "surface-bright": "#3a3939",
+              "surface-container-highest": "#353534",
+              "surface-tint": "#00e639",
+              "on-error": "#690005",
+              "on-secondary-fixed-variant": "#7e0100",
+              "error": "#ffb4ab",
+              "secondary-fixed-dim": "#ff8a78",
+              "secondary": "#ffb4a8",
+              "outline": "#919191",
+              "on-tertiary-fixed": "#ffffff",
+              "on-secondary": "#410000",
+              "surface-dim": "#131313",
+              "primary-fixed-dim": "#00530e",
+              "on-error-container": "#ffdad6",
+              "primary": "#ffffff",
+              "primary-container": "#00f63e",
+              "on-tertiary": "#1a1c1c",
+              "secondary-container": "#930100",
+              "error-container": "#93000a",
+              "on-tertiary-fixed-variant": "#e2e2e2",
+              "primary-fixed": "#006e16",
+              "on-secondary-fixed": "#410000",
+              "tertiary-fixed-dim": "#454747",
+              "on-primary-fixed-variant": "#72ff70",
+              "surface-container-low": "#1c1b1b",
+              "tertiary-container": "#909191",
+              "tertiary-fixed": "#5d5f5f",
+              "on-background": "#e5e2e1",
+              "on-surface-variant": "#c6c6c6",
+              "surface-container-high": "#2a2a2a",
+              "background": "#131313",
+              "on-primary-container": "#000000",
+              "on-primary-fixed": "#ffffff",
+              "outline-variant": "#474747",
+              "tertiary": "#e2e2e2",
+              "on-tertiary-container": "#000000",
+              "surface-container": "#201f1f",
+              "surface-container-lowest": "#0e0e0e",
+              "on-surface": "#e5e2e1",
+              "inverse-surface": "#e5e2e1"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+      }
+      .glow-primary {
+        box-shadow: 0 0 40px -10px rgba(0, 246, 62, 0.3);
+      }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Anchor -->
+<nav class="bg-[#050505]/70 backdrop-blur-xl font-['Inter'] tracking-tight text-[#e5e2e1] docked full-width top-0 fixed no-line transition-colors duration-300 bg-[#131313] to-[#1c1b1b] flex justify-between items-center w-full px-8 py-6 z-50">
+<div class="text-xl font-black tracking-tighter text-[#00f63e] uppercase">POPCORN PROPHET</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-[#474747] hover:text-[#e5e2e1] cursor-pointer transition-all duration-300">search</span>
+<span class="material-symbols-outlined text-[#00f63e] font-bold cursor-pointer transition-all duration-200 ease-in-out scale-95">account_circle</span>
+</div>
+</nav>
+<main class="min-h-screen pt-32 pb-20 px-8 max-w-7xl mx-auto flex flex-col items-center">
+<!-- Hero Verdict Section -->
+<section class="w-full mb-24 flex flex-col items-center text-center">
+<div class="mb-4">
+<span class="label-md font-label uppercase tracking-[0.2em] text-outline-variant text-sm">Ancient Kernel Consultation</span>
+</div>
+<!-- The Verdict Badge -->
+<div class="relative group">
+<div class="absolute inset-0 bg-primary-container blur-[100px] opacity-20 rounded-full"></div>
+<h1 class="display-lg text-[120px] md:text-[200px] font-black leading-none tracking-tighter text-primary-container glow-primary select-none">
+                    WATCH
+                </h1>
+</div>
+<div class="mt-8 max-w-2xl">
+<h2 class="headline-lg text-4xl font-bold tracking-tight mb-4">Oppenheimer</h2>
+<p class="body-md text-on-surface-variant text-lg leading-relaxed">
+                    The kernels have spoken. Our buttery algorithms have detected peak cinematic resonance. This is the way.
+                </p>
+</div>
+</section>
+<!-- The Breakdown: Bento Grid Layout -->
+<section class="w-full grid grid-cols-1 md:grid-cols-3 gap-6 mb-20">
+<!-- Rotten Tomatoes Card -->
+<div class="bg-surface-container-low p-8 rounded-xl flex flex-col justify-between hover:bg-surface-container-highest transition-all duration-300 group">
+<div class="flex justify-between items-start mb-12">
+<span class="material-symbols-outlined text-primary-container text-4xl">nutrition</span>
+<span class="label-sm font-label uppercase tracking-widest text-outline-variant">Critics</span>
+</div>
+<div>
+<div class="text-6xl font-black text-on-surface mb-2">94%</div>
+<div class="text-sm font-medium text-outline-variant uppercase tracking-widest">Certified Fresh</div>
+</div>
+</div>
+<!-- Google Reviews Card -->
+<div class="bg-surface-container-low p-8 rounded-xl flex flex-col justify-between hover:bg-surface-container-highest transition-all duration-300 group border-t-2 border-transparent hover:border-primary-container/20">
+<div class="flex justify-between items-start mb-12">
+<span class="material-symbols-outlined text-primary-container text-4xl">star</span>
+<span class="label-sm font-label uppercase tracking-widest text-outline-variant">Audience</span>
+</div>
+<div>
+<div class="text-6xl font-black text-on-surface mb-2">4.8<span class="text-2xl text-outline-variant">/5</span></div>
+<div class="flex gap-1 text-primary-container mb-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+</div>
+</div>
+<!-- Reddit Sentiment Card -->
+<div class="bg-surface-container-low p-8 rounded-xl flex flex-col justify-between hover:bg-surface-container-highest transition-all duration-300 group">
+<div class="flex justify-between items-start mb-12">
+<span class="material-symbols-outlined text-primary-container text-4xl">forum</span>
+<span class="label-sm font-label uppercase tracking-widest text-outline-variant">Community</span>
+</div>
+<div>
+<div class="text-2xl font-bold text-on-surface mb-2 leading-tight">Overwhelmingly Positive</div>
+<p class="text-sm text-on-surface-variant leading-relaxed italic opacity-80">
+                        "A masterclass in tension and pacing. Visuals are unmatched."
+                    </p>
+</div>
+</div>
+</section>
+<!-- CTA & Reset -->
+<div class="flex flex-col items-center gap-8 w-full">
+<button class="w-full md:w-auto px-12 py-5 bg-primary-container text-on-primary-container font-black text-lg rounded-xl flex items-center justify-center gap-3 hover:scale-[1.02] transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                START VIEWING
+            </button>
+<button class="group flex items-center gap-2 text-outline-variant hover:text-on-surface transition-colors duration-300 py-4 px-8">
+<span class="material-symbols-outlined text-sm group-hover:rotate-180 transition-transform duration-500">refresh</span>
+<span class="label-md font-label uppercase tracking-[0.1em] text-xs">Check another title</span>
+</button>
+</div>
+</main>
+<!-- Contextual Footer -->
+<footer class="bg-[#050505] w-full py-12 px-8 mt-auto border-t border-[#474747]/15 flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#474747]">
+            © 2024 POPCORN PROPHET. BUTTERY FORESIGHT.
+        </div>
+<div class="flex gap-8">
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#474747] hover:text-[#00f63e] transition-colors" href="#">Privacy</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#474747] hover:text-[#00f63e] transition-colors" href="#">Terms</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#474747] hover:text-[#00f63e] transition-colors" href="#">API</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#474747] hover:text-[#00f63e] transition-colors" href="#">About</a>
+</div>
+</footer>
+<!-- Decorative Background Cinematic Grain/Gradient -->
+<div class="fixed inset-0 pointer-events-none z-[-1] overflow-hidden">
+<div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary-container/5 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[30%] h-[30%] bg-secondary-container/5 rounded-full blur-[120px]"></div>
+<div class="w-full h-full opacity-[0.03]" data-alt="Subtle dark film grain texture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCerhhPA5zH4ADJQJs7MZ-57a27UYcpd_eIu08hoR2orImg6AzXtUIU1PRfI3Y_I1sSnYT4PPMJzUXxHiJjPPQNdjVY9aL8QLXgV1XaY3jBqJfuk92SdFjY-xQaMOpt-9Dk6GeY2D1KRdBQTAmOAneNwBCRgb9jqOwxAWf3Y9J7kycpc3mtqUlfeKISyyM09JLEJvXLyP0PRnDxYx17GpqUBO34lnlHJOpAAaDZd0NnUcpXY1mkvgpSBKlP52FPS0Ergu8VrQFld50');"></div>
+</div>
+</body></html>
