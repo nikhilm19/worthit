@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:3000'; // Change to your production URL
+const API_BASE = 'http://comforting-blancmange-f522b1.netlify.app/'; // Change to your production URL
 
 const views = {
   landing: document.getElementById('landing-view'),
